@@ -1,0 +1,288 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-image: url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+
+}
+
+/* HEADER */
+header {
+    background: rgba(173, 88, 131, 0.9);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+/* BANNER */
+.banner {
+    height: 400px;
+    background-image: url("https://images.unsplash.com/photo-1596462502278-27bfdc403348");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-text {
+    background: rgba(92, 17, 17, 0.5);
+    padding: 20px;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* BUTTON */
+button {
+    padding: 10px;
+    background: #832f5c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* CATEGORIES */
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.cat-card {
+    margin: 15px;
+    width: 220px;
+    text-align: center;
+    background: rgb(165, 141, 152);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(146, 101, 101, 0.2);
+    transition: 0.3s;
+}
+
+.cat-card:hover {
+    transform: scale(1.05);
+}
+
+.cat-card img {
+    width: 100%;
+    height: 180px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #c0548a;
+    color: white;
+}
+/* SEARCH BOX */
+.search-box {
+    position: relative;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* INPUT */
+#search {
+    padding: 12px;
+    width: 300px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    box-shadow: 0 0 10px pink;
+}
+
+/* SUGGESTION BOX */
+#suggestions {
+    position: absolute;
+    top: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    display: none;
+    z-index: 9999;
+}
+
+.title {
+    text-align: center;
+    margin-top: 20px;
+    color: #ff1493;
+}
+
+/* BRANDS */
+.brands {
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical alignment */
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 40px auto;
+    width: 100%;
+}
+
+.brand {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(75, 67, 67, 0.2);
+    transition: 0.3s;
+    text-align: center;
+    margin: 10px;
+    width: 220px;
+    margin: 0 auto;   /* 🔥 important */
+
+}
+
+.brand:hover {
+    transform: scale(1.1);
+}
+
+.brand img {
+    width: 100px;
+    height: 80px;
+    object-fit: contain;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* PRODUCT CARD */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px;
+    width: 220px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    width: 200px;
+    text-align: center;
+    margin: 10px;
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+    .brand {
+    width: 200px;
+    text-align: center;
+    margin: 10px;
+}
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px;
+    background: linear-gradient(45deg, #c594ae, #ff69b4);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* TOP BANNER LIKE YOUR IMAGE */
+.top-banner {
+   display: none;
+}
+
+/* TITLE */
+.title {
+
+    text-align: center;
+    color: rgb(90, 8, 8);
+    margin-top: 20px;
+    font-size: 32px;
+
+}
+
+/* BRAND SECTION */
+.brands {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+/* BRAND CARD */
+.brand {
+    background: #eee;
+    width: 200px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.brand:hover {
+    transform: scale(1.05);
+}
+
+/* IMAGE */
+.brand img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* TEXT */
+.brand p {
+    margin-top: 10px;
+    color: rgb(163, 32, 152);
+}
+/* JEWELLERY BACKGROUND */
+.jewellery-bg {
+    background-image: url("https://images.unsplash.com/photo-1515562141207-7a88fb7ce338");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* FOOTWEAR BACKGROUND */
+.footwear-bg {
+    background-image: url("https://images.unsplash.com/photo-1519741497674-611481863552");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    backdrop-filter: blur(10px);
+}
+
+/* COSMETICS */
+.cosmetics-bg {
+    background-image: url("https://lifestylebiosciencedermacare.com/wp-content/uploads/2025/01/Top-10-Cosmetic-Companies-in-India.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* DRESSES */
+.dresses-bg {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL181M9cTrQCIEEd8bZktbGQ46g8S_aG-B5g&s");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}

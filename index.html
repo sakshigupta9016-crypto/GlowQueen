@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GlowQueen 👑</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .search-box {
+            position: relative;
+            width: 300px;
+            margin: 20px auto;
+        }
+
+        #search {
+            width: 100%;
+            padding: 10px;
+        }
+
+        #suggestions {
+            position: absolute;
+            width: 100%;
+            background: rgb(184, 81, 81);
+            border: 1px solid #695959;
+            display: none;
+        }
+
+        #suggestions div {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        #suggestions div:hover {
+            background: rgb(117, 86, 91);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>GlowQueen 👑</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="cosmetics.html">Cosmetics</a>
+        <a href="dresses.html">Dresses</a>
+        <a href="footwear.html">Footwear</a>
+        <a href="jewellery.html">Jewellery</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+
+    <!-- SEARCH BAR -->
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search..." onkeyup="showSuggestions(this.value)">
+        <div id="suggestions"></div>
+    </div>
+
+</header>
+
+<!-- BANNER -->
+<section class="banner">
+    <div class="banner-text">
+        <h2>Everything Women Need 💖</h2>
+        <p>Shop Cosmetics, Dresses, Heels & Jewellery</p>
+        <button>Shop Now</button>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+
+    <div class="cat-card">
+        <a href="cosmetics.html">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+            <h3>Cosmetics 💄</h3>
+        </a>
+    </div>
+
+    <div class="cat-card">
+        <a href="dresses.html">
+            <img src="https://fcomindia.com/wp-content/uploads/2024/10/WCDRD24-1.webp">
+            <h3>Dresses 👗</h3>
+        </a>
+    </div>
+
+    <div class="cat-card">
+        <a href="footwear.html">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2">
+            <h3>Footwear 👠</h3>
+        </a>
+    </div>
+
+    <div class="cat-card">
+        <a href="jewellery.html">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338">
+            <h3>Jewellery 💍</h3>
+        </a>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 GlowQueen | Designed with 💖</p>
+</footer>
+
+<!-- SCRIPT -->
+<script>
+function showSuggestions(value) {
+    let box = document.getElementById("suggestions");
+    box.innerHTML = "";
+
+    let items = ["Lipstick", "Heels", "Dress", "Necklace"];
+
+    if (value === "") {
+        box.style.display = "none";
+        return;
+    }
+
+    items.forEach(item => {
+        if (item.toLowerCase().includes(value.toLowerCase())) {
+            let div = document.createElement("div");
+            div.innerText = item;
+            box.appendChild(div);
+        }
+    });
+
+    box.style.display = "block";
+}
+</script>
+
+</body>
+</html>
